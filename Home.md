@@ -42,7 +42,7 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
 ### ERD
 
-![ERD](./image_assessment_erd.png)
+![ERD](https://github.com/computationalmystic/RJI-group1/blob/master/image_assessment_erd.png)
 
 ### DDL 
 
