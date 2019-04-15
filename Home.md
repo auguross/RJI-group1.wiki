@@ -67,13 +67,12 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
     ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`) REFERENCES `Users` (`UserID`);
     
-%% ETC
 ```    
 
 
 ### User Interface Files
 
-[Main Interface](files/index.html)
+[Main Interface](https://github.com/computationalmystic/RJI-group1/blob/master/index.html)
 
 
 
@@ -81,7 +80,7 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
 [Model](https://github.com/computationalmystic/RJI-group1/tree/model) 
 
-[SQL](./image_assessment_schema.sql)
+[SQL](https://github.com/computationalmystic/RJI-group1/blob/master/image_assessment_schema.sql)
 
 
 
@@ -89,9 +88,9 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
 [Image Upload](./upload.php)
 
-[Aesthetic Score](./getScoreAesthetic.sh)
+[Aesthetic Score](https://github.com/computationalmystic/RJI-group1/blob/master/getScoreAesthetic.sh)
 
-[Technical Score](./getScoreTechnical.sh)
+[Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/getScoreTechnical.sh)
 
 
 
