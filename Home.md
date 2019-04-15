@@ -73,7 +73,7 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
 ### User Interface Files
 
-[Main Interface](./index.html)
+[Main Interface](files/index.html)
 
 
 
