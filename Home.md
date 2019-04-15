@@ -86,7 +86,7 @@ Our current implementation is utilizing Amazon AWS for the image assessment and 
 
 ### Controller Files (API or other)
 
-[Image Upload](./upload.php)
+[Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/upload.php)
 
 [Aesthetic Score](https://github.com/computationalmystic/RJI-group1/blob/master/getScoreAesthetic.sh)
 
