@@ -2,7 +2,7 @@
 
 ## Deployment Environment
 
-[Deployment environment](http://rji.glike.cf)
+[Deployment environment](http://rji2.glike.cf)
 
 ## Functional Requirements
 
