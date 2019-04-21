@@ -68,11 +68,11 @@ b.	**Laravel**
 	
 
 ### To Do:
+- Implement submission progress bar for uploads
 - Assessment needs to be implemented using Symfony
-- Login
-- File system
-- Notification
-- Load bar
+- Send notification to users once assessment complete
+- Optimize file system for large number of files
+- Need to add login interface and database queries
 
 
 
