@@ -129,7 +129,7 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 **b. Laravel**
 
-- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/upload.php)
+- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/app/Http/Controllers/ImageUploadController.php)
 
 
 ### Unit Tests:
