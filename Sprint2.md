@@ -103,8 +103,7 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 - [Main Page](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
 
 
-- [Upload Page](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/upload.php)
-
+- [Upload Page](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/Upload.html)
 
 **b. Laravel**
 
