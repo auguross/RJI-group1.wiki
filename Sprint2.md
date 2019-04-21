@@ -46,22 +46,22 @@ In the case of excessively large files being uploaded, our previous implementati
 Current Implementation:
 
 a.	Basic
--	Able to assess images and adds score to database
--	Can upload/process folders with multiple images
--	Uploads then assesses each image individually
+- Able to assess images and adds score to database
+- Can upload/process folders with multiple images
+- Uploads then assesses each image individually
 	
 
 b.	Laravel
--	Can upload folders with multiple images
--	Renames files for directory structure optimization
--	Sends notification once all files have been submitted
+- Can upload folders with multiple images
+- Renames files for directory structure optimization
+- Sends notification once all files have been submitted
 	
 
 To Do:
--	Assessment needs to be implemented using Symfony
--	Login
--	File system
--       Notification
+- Assessment needs to be implemented using Symfony
+- Login
+- File system
+- Notification
 - Load bar
 
 
