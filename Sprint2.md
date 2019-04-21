@@ -2,7 +2,9 @@
 
 ## Deployment Environment
 
-**[RJI Image Analysis Deployment](http://rji2.glike.cf)**
+- **[Prototype Implementation](http://rji2.glike.cf)**
+
+- **[Laravel Implementation](http://rji.glike.cf/image-assessment/public/)**
 
 ## User Interface
 ### Main Page:
