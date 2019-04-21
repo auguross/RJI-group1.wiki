@@ -18,22 +18,22 @@
 
 ## Use Cases:
 
-1. User File Management
+### 1. User File Management
 
 ![](https://github.com/computationalmystic/RJI-group1/blob/master/Sprint1FinalUseCase/ufm.png)
 
 
-2. Image Assessment	
+### 2. Image Assessment	
 
 ![](https://github.com/computationalmystic/RJI-group1/blob/master/Sprint1FinalUseCase/ia.jpg)
 
 
-3. Photo Browser
+### 3. Photo Browser
 
 ![](https://github.com/computationalmystic/RJI-group1/blob/master/Sprint1FinalUseCase/pb.png)
 
 
-4. Train Model
+### 4. Train Model
 
 ![](https://github.com/computationalmystic/RJI-group1/blob/master/UseCaseDiagrams/tm.png)
 
