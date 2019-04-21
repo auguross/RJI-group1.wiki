@@ -4,6 +4,16 @@
 
 [Deployment environment](http://rji2.glike.cf)
 
+## User Interface
+### Main Page:
+
+![](https://github.com/computationalmystic/RJI-group1/blob/master/MainPage.JPG)
+
+### Upload Page:
+
+![](https://github.com/computationalmystic/RJI-group1/blob/master/UploadPage.png)
+
+
 ## Functional Requirements
 
 
