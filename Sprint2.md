@@ -96,8 +96,9 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 ### User Interface Files
 
-[Main Interface](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
+[Basic Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/upload.php)
 
+[Laravel Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
 
 ### Model Files (Database Access)
 
