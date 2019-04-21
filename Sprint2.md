@@ -43,7 +43,7 @@ In the case of excessively large files being uploaded, our previous implementati
 
 ### Current Implementation:
 
-a.	**Basic**
+a.	**Prototype**
 - Able to assess images and adds score to database
 - Can upload/process folders with multiple images
 - Uploads then assesses each image individually
