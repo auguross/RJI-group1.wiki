@@ -98,9 +98,18 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 ### User Interface Files
 
-[Basic Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/upload.php)
+**a. Prototype**
 
-[Laravel Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
+- [Main Page](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
+
+
+- [Upload Page](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/upload.php)
+
+
+**b. Laravel**
+
+
+- [Laravel Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
 
 ### Model Files (Database Access)
 
@@ -111,11 +120,18 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 ### Controller Files (API or other)
 
-[Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/public/index.php)
-
 [Aesthetic Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreAestheticAPI.sh)
 
 [Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreTechnicalAPI.sh)
+
+**a. Prototype**
+
+- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/public/index.php)
+
+**b. Laravel**
+
+- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/public/index.php)
+
 
 ### Unit Tests:
 - Upload different types of file extensions
