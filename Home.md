@@ -1,1 +1,1 @@
-Welcome to the RJI-group1 wiki!
+Documentation for each sprint:
