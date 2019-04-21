@@ -40,30 +40,29 @@
 - Seeded with dummy data for testing
 - Plans to eventually train assessment algorithm to rank differently depending on category
 
-Project Direction:
-In the case of excessively large files being uploaded, our previous implementation would not be feasible as the user would be forced to sit at the browser for hours. As such, we have decided to implement the Laravel PHP framework to facilitate the development of this project. This framework allows for easy creation of a queue system so that file assessment may be done in parallel; using Beanstalkd as our queue, Supervisor as our listener, and Symfony to deploy workers using console commands, the assessment process should be further optimized.
+## Project Direction:
+In the case of excessively large files being uploaded, our previous implementation would not be feasible as the user would be forced to sit at the browser for hours. As such, we have decided to implement the Laravel PHP framework to facilitate the development of this project. This framework allows for easy creation of a queue system so that file assessment may be done in parallel; using Beanstalkd as our queue, Supervisor as our listener, and Symfony to deploy workers using console commands, the assessment process should be further optimized. Additionally, we have added the ImageID from our mySQL database to the filename upon storage so that there will be no collisions when uploading files that share names with previously uploaded files.
 
 Current Implementation:
 
 a.	Basic
--	Assesses images and adds score to database
--	Can process folders with multiple images
--	Submits one photo then runs assessment
+-	Able to assess images and adds score to database
+-	Can upload/process folders with multiple images
+-	Uploads then assesses each image individually
 	
 
 b.	Laravel
--	Assessment needs to be implemented (Symfony)
+-	Can upload folders with multiple images
 -	Renames files for directory structure optimization
 -	Sends notification once all files have been submitted
 	
 
 To Do:
--	Add background processing
+-	Assessment needs to be implemented using Symfony
 -	Login
 -	File system
 -       Notification
--
-	
+- Load bar
 
 
 
