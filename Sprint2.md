@@ -112,16 +112,16 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 ### Model Files (Database Access)
 
-[Model](https://github.com/computationalmystic/RJI-group1/tree/master/model) 
+- [Model](https://github.com/computationalmystic/RJI-group1/tree/master/model) 
 
-[SQL](https://github.com/computationalmystic/RJI-group1/blob/master/image_assessment_schema.sql)
+- [SQL](https://github.com/computationalmystic/RJI-group1/blob/master/image_assessment_schema.sql)
 
 
 ### Controller Files (API or other)
 
-[Aesthetic Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreAestheticAPI.sh)
+- [Aesthetic Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreAestheticAPI.sh)
 
-[Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreTechnicalAPI.sh)
+- [Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreTechnicalAPI.sh)
 
 **a. Prototype**
 
