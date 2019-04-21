@@ -2,7 +2,7 @@
 
 ## Deployment Environment
 
-[Deployment environment](http://rji2.glike.cf)
+**[RJI Image Analysis Deployment](http://rji2.glike.cf)**
 
 ## User Interface
 ### Main Page:
@@ -106,11 +106,11 @@ PRIMARY KEY (`UserID`)
 ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`) REFERENCES `Users` (`UserID`);
 ```    
 
+## Relevant Files
 
 ### User Interface Files
 
 [Main Interface](https://github.com/computationalmystic/RJI-group1/blob/master/index.html)
-
 
 
 ### Model Files (Database Access)
@@ -118,7 +118,6 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 [Model](https://github.com/computationalmystic/RJI-group1/tree/model) 
 
 [SQL](https://github.com/computationalmystic/RJI-group1/blob/master/image_assessment_schema.sql)
-
 
 
 ### Controller Files (API or other)
@@ -129,6 +128,11 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 [Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/getScoreTechnical.sh)
 
-
+### Unit Tests:
+.
+.
+.
+.
+.
 
 
