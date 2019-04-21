@@ -108,8 +108,8 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 **b. Laravel**
 
+- [Laravel Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/resources/views/create.blade.php)
 
-- [Laravel Upload](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/index.html)
 
 ### Model Files (Database Access)
 
@@ -130,7 +130,7 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 
 **b. Laravel**
 
-- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/public/index.php)
+- [Image Upload](https://github.com/computationalmystic/RJI-group1/blob/master/image-assessment/app/Http/Controllers/ImageUploadController.php)
 
 
 ### Unit Tests:
