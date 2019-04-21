@@ -42,11 +42,24 @@
 
 Current Implementation:
 
-- Implementation is utilizing Amazon AWS for limited interface and storage library
-- Set up an image assessment library and seeded it with dummy data to test its capabilities
-- Implemented a basic database schema, and have stored our files using the Filestream functionality SQL has. 
+a.	Basic
+-	Assesses images and adds score to database
+-	Can process folders with multiple images
+-	Submits one photo then runs assessment
+	
 
-![](https://github.com/computationalmystic/RJI-group1/blob/master/Sprint1FinalUseCase/overview.png)
+b.	Laravel
+-	Assessment needs to be implemented (Symfony)
+-	Renames files for directory structure optimization
+-	Sends notification once all files have been submitted
+	
+
+To Do:
+-	Assesses images and adds score to database
+-	Can process folders with multiple images
+-	Submits one photo then runs assessment
+	
+
 
 
 ## Database Design
