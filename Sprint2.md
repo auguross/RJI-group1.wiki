@@ -45,13 +45,13 @@ In the case of excessively large files being uploaded, our previous implementati
 
 ### Current Implementation:
 
-a.	Basic
+a.	**Basic**
 - Able to assess images and adds score to database
 - Can upload/process folders with multiple images
 - Uploads then assesses each image individually
 	
 
-b.	Laravel
+b.	**Laravel**
 - Can upload folders with multiple images
 - Renames files for directory structure optimization
 - Sends notification once all files have been submitted
