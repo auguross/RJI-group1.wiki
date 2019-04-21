@@ -116,10 +116,10 @@ ALTER TABLE `Images` ADD CONSTRAINT `fk_Photo_User_1` FOREIGN KEY (`UploaderID`)
 [Technical Score](https://github.com/computationalmystic/RJI-group1/blob/master/html%26CSS/getScoreTechnicalAPI.sh)
 
 ### Unit Tests:
-.
-.
-.
-.
-.
+- Upload different types of file extensions
+- File with name of previously uploaded file
+- File name valid(prevent SQL/script injections)
+- Server has enough storage for file uploads
+- Multiple users uploading files at same time
 
 
