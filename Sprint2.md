@@ -2,7 +2,7 @@
 
 ## Deployment Environment
 
-- **[Prototype Implementation](https://rji2.glike.cf)**
+- **[Prototype Implementation](http://rji.glike.cf)**
 
 - **[Laravel Implementation](https://rji.glike.cf/image-assessment/public/)**
 
